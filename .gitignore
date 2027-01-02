@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw EEG / local caches (never commit participant-level data)
+*.npz
+*.fif
+*.edf
+*.bdf
+*.set
+*.fdt
+*.vhdr
+*.eeg
+*.vmrk

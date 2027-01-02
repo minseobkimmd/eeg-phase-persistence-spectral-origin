@@ -1,0 +1,11 @@
+dataset,n_epochs,n_total,n_ge_2n,n_ge_24,min_available,max_available,overlap_if_all
+tdbrain,1,575,575,570,17,30,0
+tdbrain,2,575,575,570,17,30,0
+tdbrain,4,575,575,570,17,30,0
+tdbrain,8,575,575,570,17,30,0
+tdbrain,12,575,570,570,17,30,5
+dortmund,1,608,608,606,12,29,0
+dortmund,2,608,608,606,12,29,0
+dortmund,4,608,608,606,12,29,0
+dortmund,8,608,607,606,12,29,1
+dortmund,12,608,606,606,12,29,2

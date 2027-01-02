@@ -1,0 +1,17 @@
+analysis,train,test,coordinate,value,n
+corrected_within_half_split,tdbrain,tdbrain,cycles,0.024302566352552773,288
+corrected_within_half_split,tdbrain,tdbrain,seconds,0.025322544272087615,288
+corrected_within_half_split,tdbrain,tdbrain,x,0.009813069035563733,288
+corrected_within_half_split,tdbrain,tdbrain,gain,0.596212643010315,288
+stratified_sigma_permutation,tdbrain,tdbrain,gain_mean,-0.32511243132993906,300
+corrected_within_half_split,dortmund,dortmund,cycles,0.024185110678855,304
+corrected_within_half_split,dortmund,dortmund,seconds,0.02706238839437027,304
+corrected_within_half_split,dortmund,dortmund,x,0.00961626313110892,304
+corrected_within_half_split,dortmund,dortmund,gain,0.6023891203641916,304
+stratified_sigma_permutation,dortmund,dortmund,gain_mean,-0.4495057423759483,300
+corrected_cross_cohort,tdbrain,dortmund,cycles,0.02535277357910301,608
+corrected_cross_cohort,tdbrain,dortmund,seconds,0.02787122630262425,608
+corrected_cross_cohort,tdbrain,dortmund,x,0.009094598434884539,608
+corrected_cross_cohort,dortmund,tdbrain,cycles,0.023219184373745674,575
+corrected_cross_cohort,dortmund,tdbrain,seconds,0.025005093340571223,575
+corrected_cross_cohort,dortmund,tdbrain,x,0.010131888019387626,575
